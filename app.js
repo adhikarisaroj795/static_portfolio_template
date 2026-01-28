@@ -101,10 +101,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const cursor = document.querySelector(".cursor");
 
   const textArray = [
-    "Web Developer",
-    "UI/UX Designer",
-    "Student",
-    "Problem Solver",
+    "AI Engineer",
+    "MLOps",
+    "Data Scientist",
+    "Full Stack Developer",
   ];
   let textArrayIndex = 0;
   let charIndex = 0;
